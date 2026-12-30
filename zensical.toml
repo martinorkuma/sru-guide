@@ -4,9 +4,10 @@ site_url = "https://martinorkuma.github.io/sru-guide/"
 
 nav = [
   { "Home" = "index.md" },
+  { "Program Structure" = "program-structure.md" }
   { "First 72 Hours" = "first-72-hours.md" }, 
-  { "Program Structure" = "program-structure.md" },
-  { "Who's Who" = "whos-who.md" },
+  { "SRU Who's Who" = "whos-who.md" },
+  { "WTSP" = "WTSP.md" }
   { "Crisis Support" = "crisis-support.md" },]
 
 extra_css = ["assets/extra.css"]
