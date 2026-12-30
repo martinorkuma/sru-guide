@@ -1,5 +1,10 @@
 # Welcome to the Soldier Recovery Unit!
 
+New Soldiers coming into the SRU come into the Intake Platoon on SRU Evaluation orders and then will take one of three paths:
+
+
+<img src="" width="450">
+
 The SRU is broken down into four phases: 
 
 1. SRU Evaluation: 
