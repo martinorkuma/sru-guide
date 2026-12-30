@@ -6,8 +6,9 @@ New Soldiers coming into the SRU come into the Intake Platoon on SRU Evaluation 
 
 How the SRU is organized
 
-The SRU is organized into four elements. Your placement depends on your medical needs and your stage of recovery.
+The SRU is organized into four elements. Your placement depends on your medical needs and stage of recovery.
 
+---
 1. SRU Evaluation (SRU-E)  
 This is the intake phase. You are medically evaluated to determine whether your wound, illness, or injury meets the criteria for SRU entry or requires definitive care.
 - Orders: 90 days under 10 USC 12301(h)
