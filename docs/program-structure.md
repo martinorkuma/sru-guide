@@ -2,7 +2,7 @@
 
 New Soldiers coming into the SRU come into the Intake Platoon on SRU Evaluation orders and then will take one of three paths:
 
-<img src="assets/soldier_in_recovery_three_pathways.png" width="450" alt="Soldier Recovery Pathways">  
+<img src="assets/soldier-in-recovery-pathways.png" width="450" alt="Soldier Recovery Pathways">  
 
 How the SRU is organized
 
