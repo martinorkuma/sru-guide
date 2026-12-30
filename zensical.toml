@@ -7,7 +7,7 @@ nav = [
   { "Program Structure" = "program-structure.md" },
   { "First 72 Hours" = "first-72-hours.md" }, 
   { "SRU Who's Who" = "whos-who.md" },
-  { "WTSP" = "WTSP.md" }
+  { "WTSP" = "WTSP.md" },
   { "Crisis Support" = "crisis-support.md" }]
 
 extra_css = ["assets/extra.css"]
